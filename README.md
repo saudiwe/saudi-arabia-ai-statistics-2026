@@ -1,5 +1,7 @@
 # Saudi Arabia AI Statistics 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25190857.svg)](https://doi.org/10.5281/zenodo.25190857)
+
 A small, primary-source dataset on Saudi Arabia's AI economy: company registrations, public awareness, training volumes, employer adoption, and dated policy/platform events. Compiled by [SaudiWe](https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/) and updated 14 December 2026.
 
 **Canonical page (bilingual, with charts and context):** https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/
@@ -25,3 +27,11 @@ CC BY 4.0 — cite as: SaudiWe, "Saudi Arabia AI Statistics 2026", https://saudi
 
 ## Contact
 info@saudiwe.com
+
+## Also available on
+- Canonical page (EN): https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/
+- Canonical page (AR): https://saudiwe.com/saudi-arabia-ai-statistics-2026/
+- Zenodo record: https://zenodo.org/records/25190858
+- Report (Scribd): https://www.scribd.com/document/1107167796/Saudi-Arabia-AI-Statistics-2026-Registrations-Training-Adoption-SaudiWe
+- Slides (Scribd): https://www.scribd.com/document/1107168025/Saudi-Arabia-AI-Statistics-2026-Registrations-Training-Adoption
+- Slides (Speaker Deck): https://speakerdeck.com/saudiwe/saudi-ai-statistics-2026-deck
