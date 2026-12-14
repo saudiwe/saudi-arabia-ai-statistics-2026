@@ -35,3 +35,6 @@ info@saudiwe.com
 - Report (Scribd): https://www.scribd.com/document/1107167796/Saudi-Arabia-AI-Statistics-2026-Registrations-Training-Adoption-SaudiWe
 - Slides (Scribd): https://www.scribd.com/document/1107168025/Saudi-Arabia-AI-Statistics-2026-Registrations-Training-Adoption
 - Slides (Speaker Deck): https://speakerdeck.com/saudiwe/saudi-ai-statistics-2026-deck
+- Kaggle: https://www.kaggle.com/datasets/saudiwe/saudi-arabia-ai-statistics-2026
+- Hugging Face: https://huggingface.co/datasets/Saudiwe/saudi-arabia-ai-statistics-2026
+- Issuu (report): https://issuu.com/saudiwe/docs/saudi_arabia_ai_statistics_2026_registrations_t
