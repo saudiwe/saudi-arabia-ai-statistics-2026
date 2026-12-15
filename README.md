@@ -37,6 +37,7 @@ info@saudiwe.com
 - Slides (Speaker Deck): https://speakerdeck.com/saudiwe/saudi-ai-statistics-2026-deck
 - Kaggle: https://www.kaggle.com/datasets/saudiwe/saudi-arabia-ai-statistics-2026
 - Hugging Face: https://huggingface.co/datasets/Saudiwe/saudi-arabia-ai-statistics-2026
+- Mendeley Data: https://data.mendeley.com/datasets/bgwcgrrv55/1
 - Issuu (report): https://issuu.com/saudiwe/docs/saudi_arabia_ai_statistics_2026_registrations_t
 - Internet Archive (report): https://archive.org/details/saudi-ai-statistics-2026-report
 - Internet Archive (dataset): https://archive.org/details/saudi-ai-statistics-2026-dataset-v1.1
