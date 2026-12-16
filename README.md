@@ -45,3 +45,7 @@ info@saudiwe.com
 - Figshare: https://figshare.com/articles/dataset/Saudi_Arabia_AI_Statistics_2026_An_Open_Dataset_of_Official_AI_Indicators/35350645 (DOI: 10.6084/m9.figshare.35350645)
 
 - DoltHub: https://www.dolthub.com/repositories/saudiwe/saudi-arabia-ai-statistics-2026
+- B2SHARE (EUDAT): https://doi.org/10.23728/b2share.wdsnh-gj276
+- Tableau Public: https://public.tableau.com/app/profile/khaled.al.turki/viz/SaudiArabiaAIStatistics2026/Dashboard1
+
+
