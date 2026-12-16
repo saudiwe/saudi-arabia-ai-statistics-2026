@@ -43,3 +43,5 @@ info@saudiwe.com
 - Internet Archive (dataset): https://archive.org/details/saudi-ai-statistics-2026-dataset-v1.1
 
 - Figshare: https://figshare.com/articles/dataset/Saudi_Arabia_AI_Statistics_2026_An_Open_Dataset_of_Official_AI_Indicators/35350645 (DOI: 10.6084/m9.figshare.35350645)
+
+- DoltHub: https://www.dolthub.com/repositories/saudiwe/saudi-arabia-ai-statistics-2026
