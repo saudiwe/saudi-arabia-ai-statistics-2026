@@ -1,16 +1,16 @@
 # Saudi Arabia AI Statistics 2026
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25190857.svg)](https://doi.org/10.5281/zenodo.25190857)
-
-A small, primary-source dataset on Saudi Arabia's AI economy: company registrations, public awareness, training volumes, employer adoption, and dated policy/platform events. Compiled by [SaudiWe](https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/) and updated 14 December 2026.
+A small, primary-source dataset on Saudi Arabia's AI economy: company registrations, public awareness, training and business adoption — every figure traced to an official Saudi source (Ministry of Commerce, SDAIA, GASTAT).
 
 **Canonical page (bilingual, with charts and context):** https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/
 
 ## Files
+
 - `saudi-arabia-ai-statistics-2026.csv` — one row per statistic: value, change, source, source URL, as-of date
 - `saudi-arabia-ai-statistics-2026.json` — same data, machine-readable
 
 ## Headline figures
+
 | Statistic | Value | Source |
 |---|---|---|
 | Active AI commercial registrations (end Q3 2026) | 24,693 (+31% YoY) | Ministry of Commerce via SPA |
@@ -54,5 +54,6 @@ info@saudiwe.com
 - Figma Chart Kit: https://www.figma.com/community/file/1715339568196846179/saudi-arabia-ai-statistics-2026-chart-kit
 - Notion tracker: https://airy-giver-0c9.notion.site/Saudi-AI-Statistics-2026-Tracker-439b3690452c809ca0b6e661ea0124de
 - Leanpub: https://leanpub.com/saudiarabiaaistatistics2026
- - PyPI: https://pypi.org/project/saudi-ai-statistics/
- - ORCID: https://orcid.org/0009-0006-9056-4783
+- CKAN: https://ckan.saudiwe.com/dataset/saudi-arabia-ai-statistics-2026
+- PyPI: https://pypi.org/project/saudi-ai-statistics/
+- ORCID: https://orcid.org/0009-0006-9056-4783
