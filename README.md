@@ -47,5 +47,4 @@ info@saudiwe.com
 - DoltHub: https://www.dolthub.com/repositories/saudiwe/saudi-arabia-ai-statistics-2026
 - B2SHARE (EUDAT): https://doi.org/10.23728/b2share.wdsnh-gj276
 - Tableau Public: https://public.tableau.com/app/profile/khaled.al.turki/viz/SaudiArabiaAIStatistics2026/Dashboard1
-
-
+- Flourish: https://public.flourish.studio/story/3885067/
