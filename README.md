@@ -48,4 +48,10 @@ info@saudiwe.com
 - Flourish: https://public.flourish.studio/story/3885067/
 - KCWorks: https://works.hcommons.org/records/87xhy-3jb74 (DOI: 10.17613/87xhy-3jb74)
 - Codeberg: https://codeberg.org/saudiwe/saudi-arabia-ai-statistics-2026
+- Piktochart: https://create.piktochart.com/output/fec335c465a1-saudi-arabia-ai-statistics-2026
+- Felt: https://felt.com/map/Saudi-Arabia-AI-Statistics-2026-bWxc1xsqTWOxdfE9C19CmhgC
+- Streamlit explorer: https://saudi-ai-statistics-explorer.streamlit.app
 - ORCID: https://orcid.org/0009-0006-9056-4783
+
+
+
