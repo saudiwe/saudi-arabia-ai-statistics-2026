@@ -57,3 +57,6 @@ info@saudiwe.com
 - CKAN: https://ckan.saudiwe.com/dataset/saudi-arabia-ai-statistics-2026
 - PyPI: https://pypi.org/project/saudi-ai-statistics/
 - ORCID: https://orcid.org/0009-0006-9056-4783
+
+- Harvard Dataverse: https://doi.org/10.7910/DVN/2K9SYL
+- ICPSR: https://www.icpsr.umich.edu/web/ICPSR/studies/327852
