@@ -54,4 +54,5 @@ info@saudiwe.com
 - Figma Chart Kit: https://www.figma.com/community/file/1715339568196846179/saudi-arabia-ai-statistics-2026-chart-kit
 - Notion tracker: https://airy-giver-0c9.notion.site/Saudi-AI-Statistics-2026-Tracker-439b3690452c809ca0b6e661ea0124de
 - Leanpub: https://leanpub.com/saudiarabiaaistatistics2026
+ - PyPI: https://pypi.org/project/saudi-ai-statistics/
  - ORCID: https://orcid.org/0009-0006-9056-4783
