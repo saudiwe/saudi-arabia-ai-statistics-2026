@@ -41,11 +41,10 @@ info@saudiwe.com
 - Issuu (report): https://issuu.com/saudiwe/docs/saudi_arabia_ai_statistics_2026_registrations_t
 - Internet Archive (report): https://archive.org/details/saudi-ai-statistics-2026-report
 - Internet Archive (dataset): https://archive.org/details/saudi-ai-statistics-2026-dataset-v1.1
-
 - Figshare: https://figshare.com/articles/dataset/Saudi_Arabia_AI_Statistics_2026_An_Open_Dataset_of_Official_AI_Indicators/35350645 (DOI: 10.6084/m9.figshare.35350645)
-
 - DoltHub: https://www.dolthub.com/repositories/saudiwe/saudi-arabia-ai-statistics-2026
 - B2SHARE (EUDAT): https://doi.org/10.23728/b2share.wdsnh-gj276
 - Tableau Public: https://public.tableau.com/app/profile/khaled.al.turki/viz/SaudiArabiaAIStatistics2026/Dashboard1
 - Flourish: https://public.flourish.studio/story/3885067/
+- KCWorks: https://works.hcommons.org/records/87xhy-3jb74 (DOI: 10.17613/87xhy-3jb74)
 - ORCID: https://orcid.org/0009-0006-9056-4783
