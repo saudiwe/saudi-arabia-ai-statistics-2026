@@ -47,4 +47,5 @@ info@saudiwe.com
 - Tableau Public: https://public.tableau.com/app/profile/khaled.al.turki/viz/SaudiArabiaAIStatistics2026/Dashboard1
 - Flourish: https://public.flourish.studio/story/3885067/
 - KCWorks: https://works.hcommons.org/records/87xhy-3jb74 (DOI: 10.17613/87xhy-3jb74)
+- Codeberg: https://codeberg.org/saudiwe/saudi-arabia-ai-statistics-2026
 - ORCID: https://orcid.org/0009-0006-9056-4783
