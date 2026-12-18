@@ -60,3 +60,12 @@ info@saudiwe.com
 
 - Harvard Dataverse: https://doi.org/10.7910/DVN/2K9SYL
 - ICPSR: https://www.icpsr.umich.edu/web/ICPSR/studies/327852
+
+- SlideShare: https://www.slideshare.net/slideshow/saudi-arabia-ai-statistics-2026-open-dataset-cc-by-4-0/289624874
+- Hashnode: https://saudiwe.hashnode.dev/saudi-arabia-s-ai-boom-in-numbers-24-693-registrations-and-counting
+- GitBook: https://saudiwe.gitbook.io/saudi-arabia-ai-statistics-2026/
+- Read the Docs: https://saudi-arabia-ai-statistics-2026.readthedocs.io/
+- RDA: https://www.rd-alliance.org/groups/ai-in-research/posts/introducing-saudi-arabia-ai-statistics-2026-an-open-dataset-cc-by-4-0/
+- Looker Studio: https://datastudio.google.com/reporting/be1b1b90-449e-483c-96f1-73b2f45d289a/page/qmkFG
+- Venngage: https://infograph.venngage.com/pl/PUaQs6gtk
+- Storytelling with Data: https://community.storytellingwithdata.com/challenges/dec-2026-borrow-a-chart-from-another-industry/saudi-arabias-ai-awareness-adoption-gap
