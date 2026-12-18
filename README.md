@@ -85,3 +85,4 @@ info@saudiwe.com
 - Academia.edu: https://www.academia.edu/184294715/Saudi_Arabia_AI_Statistics_2026
 
 
+- Wikiversity: https://en.wikiversity.org/wiki/User:SaudiWeMag/Saudi_Arabia_AI_data_literacy
