@@ -1,0 +1,55 @@
+---
+title: "Saudi Arabia AI Statistics 2026"
+author: "SaudiWe"
+format: html
+---
+
+# Saudi Arabia AI Statistics 2026
+
+Open dataset (CC BY 4.0) by SaudiWe — Khaled Al-Turki, Riyadh, Saudi Arabia.
+
+- Data portal: [https://saudiwe.com/data/](https://saudiwe.com/data/)
+- Zenodo concept DOI: [10.5281/zenodo.25190857](https://doi.org/10.5281/zenodo.25190857)
+- Harvard Dataverse DOI: [10.7910/DVN/2K9SYL](https://doi.org/10.7910/DVN/2K9SYL)
+- GitHub repository: [saudiwe/saudi-arabia-ai-statistics-2026](https://github.com/saudiwe/saudi-arabia-ai-statistics-2026)
+
+## Headline statistics
+
+- 24,693 AI commercial registrations by end-Q3 2026 (+31%)
+- 84% AI awareness
+- 74% know real-world uses of AI
+- 33.1% of establishments used AI in 2025
+- 664 data/AI companies
+- Approximately $9.1B across approximately 70 deals
+
+## Indicators
+
+| # | Indicator | Value | Unit | Year | Source |
+|---|---|---|---|---|---|
+| 1 | AI commercial registrations | 24,693 | registrations | 2026 (end-Q3) | Ministry of Commerce / SaudiWe analysis |
+| 2 | AI awareness | 84 | % | 2025 | GASTAT AI Statistics 2025 |
+| 3 | Know real-world uses of AI | 74 | % | 2025 | GASTAT AI Statistics 2025 |
+| 4 | Establishments using AI | 33.1 | % | 2025 | GASTAT AI Statistics 2025 |
+| 5 | Establishments with AI policy | 42 | % | 2025 | GASTAT AI Statistics 2025 |
+| 6 | Establishments with AI strategy | 30.1 | % | 2025 | GASTAT AI Statistics 2025 |
+| 7 | Establishments collecting AI data | 41.4 | % | 2025 | GASTAT AI Statistics 2025 |
+| 8 | Establishments using ML | 39 | % | 2025 | GASTAT AI Statistics 2025 |
+| 9 | Establishments using Generative AI | 28.6 | % | 2025 | GASTAT AI Statistics 2025 |
+| 10 | Individuals using Generative AI | 41.9 | % | 2025 | GASTAT AI Statistics 2025 |
+| 11 | Individuals using speech recognition | 47.4 | % | 2025 | GASTAT AI Statistics 2025 |
+| 12 | Individuals using text generation | 43.9 | % | 2025 | GASTAT AI Statistics 2025 |
+| 13 | SDAIA training beneficiaries | 2,000,000+ | beneficiaries | 2025 | SDAIA (HRDF) |
+| 14 | Data/AI companies | 664 | companies | 2026 | SaudiWe analysis / Ministry of Commerce |
+| 15 | AI deal value | ~9.1 | $B | 2026 | SaudiWe analysis |
+| 16 | AI deals | ~70 | deals | 2026 | SaudiWe analysis |
+| 17 | AI registrations growth | 31 | % | 2026 | Ministry of Commerce / SaudiWe analysis |
+| 18 | AI training programmes | 19 | programmes | 2025 | SDAIA |
+| 19 | Open dataset indicators | 19 | indicators | 2026 | SaudiWe |
+
+## Sources
+
+SDAIA, GASTAT, and the Ministry of Commerce.
+
+## Citation
+
+SaudiWe (2026). Saudi Arabia AI Statistics 2026. Data portal: https://saudiwe.com/data/ · Zenodo DOI: 10.5281/zenodo.25190857 · Harvard Dataverse DOI: 10.7910/DVN/2K9SYL. Licence: CC BY 4.0.
