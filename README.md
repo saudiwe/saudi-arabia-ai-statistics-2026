@@ -75,4 +75,13 @@ info@saudiwe.com
 - Bitbucket: https://bitbucket.org/saudiwe/saudi-arabia-ai-statistics-2026
 - Launchpad: https://launchpad.net/saudi-arabia-ai-statistics-2026
 - MindMeister: https://www.mindmeister.com/4135099341/saudi-arabia-ai-statistics-2026
+- Weights & Biases: https://forge.coreweave.com/wandb/saudiwe-org/saudi-arabia-ai-statistics-2026/reports/Saudi-Arabia-AI-Statistics-2026--VmlldzoxODQ1NTczOA
+- KNIME Hub: https://hub.knime.com/saudiwe/spaces/Public/~4V3n7U17LNEXRpuy/
+- Prezi: https://prezi.com/page/asi54cn7rkreWq2ypcQu5Z/saudi-arabia-ai-statistics-2026
+- Gamma: https://saudiwe-g8t1cep.gamma.site/
+- Emaze: https://www.emaze.com/@ALCICOTLT/saudi-arabia-ai-statistics-2026
+- Miro: https://miro.com/app/board/uXjVEBCl-Jw=/
+- Lumi H5P: https://app.lumi.education/hub/content/3a9c6936-0790-4515-9ee1-da74caf90376/saudi-arabia-ai-statistics-2026-awareness-vs-adoption
+- Academia.edu: https://www.academia.edu/184294715/Saudi_Arabia_AI_Statistics_2026
+
 
