@@ -72,4 +72,7 @@ info@saudiwe.com
 - MERLOT: https://www.merlot.org/merlot/viewMaterial.htm?id=824242359
 - Deepnote: https://deepnote.com/workspace/SaudiWe-a45f02fa-5db3-4861-acad-dd4dac2caf51/project/Khaled-Al-Turkis-Untitled-project-11f5a8fb-6b85-468f-ae33-7a61b8f7bd1d/notebook/5e503978d6ff444d8beebffc7819609b
 - LibHunt: https://www.libhunt.com/r/saudi-arabia-ai-statistics-2026
+- Bitbucket: https://bitbucket.org/saudiwe/saudi-arabia-ai-statistics-2026
+- Launchpad: https://launchpad.net/saudi-arabia-ai-statistics-2026
+- MindMeister: https://www.mindmeister.com/4135099341/saudi-arabia-ai-statistics-2026
 
