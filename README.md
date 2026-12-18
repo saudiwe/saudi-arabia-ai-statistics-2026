@@ -86,3 +86,8 @@ info@saudiwe.com
 
 
 - Wikiversity: https://en.wikiversity.org/wiki/User:SaudiWeMag/Saudi_Arabia_AI_data_literacy
+
+- Wakelet: https://wakelet.com/wake/OcLA174qRaTqGUAzZ_I8X
+- Posit Connect Cloud: https://connect.posit.cloud/saudiwe/content/01a288e2-8442-71c8-0fd1-485c8efcfdea
+
+
