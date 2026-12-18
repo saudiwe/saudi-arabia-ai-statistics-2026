@@ -71,5 +71,5 @@ info@saudiwe.com
 - Storytelling with Data: https://community.storytellingwithdata.com/challenges/dec-2026-borrow-a-chart-from-another-industry/saudi-arabias-ai-awareness-adoption-gap
 - MERLOT: https://www.merlot.org/merlot/viewMaterial.htm?id=824242359
 - Deepnote: https://deepnote.com/workspace/SaudiWe-a45f02fa-5db3-4861-acad-dd4dac2caf51/project/Khaled-Al-Turkis-Untitled-project-11f5a8fb-6b85-468f-ae33-7a61b8f7bd1d/notebook/5e503978d6ff444d8beebffc7819609b
-
+- LibHunt: https://www.libhunt.com/r/saudi-arabia-ai-statistics-2026
 
