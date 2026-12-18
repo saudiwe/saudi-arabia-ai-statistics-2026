@@ -69,3 +69,7 @@ info@saudiwe.com
 - Looker Studio: https://datastudio.google.com/reporting/be1b1b90-449e-483c-96f1-73b2f45d289a/page/qmkFG
 - Venngage: https://infograph.venngage.com/pl/PUaQs6gtk
 - Storytelling with Data: https://community.storytellingwithdata.com/challenges/dec-2026-borrow-a-chart-from-another-industry/saudi-arabias-ai-awareness-adoption-gap
+- MERLOT: https://www.merlot.org/merlot/viewMaterial.htm?id=824242359
+- Deepnote: https://deepnote.com/workspace/SaudiWe-a45f02fa-5db3-4861-acad-dd4dac2caf51/project/Khaled-Al-Turkis-Untitled-project-11f5a8fb-6b85-468f-ae33-7a61b8f7bd1d/notebook/5e503978d6ff444d8beebffc7819609b
+
+
