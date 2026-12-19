@@ -22,6 +22,9 @@ A small, primary-source dataset on Saudi Arabia's AI economy: company registrati
 ## Methodology and caveats
 Every figure traces to the primary source in its row. SDAIA's 1.2M SAMAI figure (July 2026) and its 1.56M total-beneficiaries figure (June 2026 statement) are separate sourced numbers, kept as separate rows. Registration counts are active commercial registrations, not company counts. Dated events (WhatsApp enforcement, HUMAIN+ launch) are included because they move the talent and platform market the dataset tracks.
 
+## Changelog
+- **2026-12-19 (v1.1.1, source-link repair; no values changed):** GASTAT rows (AI use 33.1%; ICT sector 61.1%) now cite GASTAT's primary bulletin, *Establishments ICT Access and Usage Statistics 2025* (published 14 June 2026): https://www.stats.gov.sa/documents/d/guest/establishments-ict-access-and-usage-statistics-2025-en-pdf — replacing the secondary link https://jornews.com/post/160621. Total AI training beneficiaries row now cites the official SDAIA statement carried by SPA, 15 June 2026 ("exceeded 1,563,983 … including 14,495 specialists"): https://www.spa.gov.sa/en/N2612574 — replacing https://me.peoplemattersglobal.com/news/economy-policy/saudi-arabia-expands-ai-push-as-training-reaches-more-than-15-million-citizens-52251. The CSV has no notes column, so replaced secondary URLs are preserved here.
+
 ## License
 CC BY 4.0 — cite as: SaudiWe, "Saudi Arabia AI Statistics 2026", https://saudiwe.com/en/saudi-arabia-ai-statistics-2026/
 
@@ -37,6 +40,7 @@ info@saudiwe.com
 - Slides (Speaker Deck): https://speakerdeck.com/saudiwe/saudi-ai-statistics-2026-deck
 - Kaggle: https://www.kaggle.com/datasets/saudiwe/saudi-arabia-ai-statistics-2026
 - Hugging Face: https://huggingface.co/datasets/Saudiwe/saudi-arabia-ai-statistics-2026
+- Hugging Face Space: https://huggingface.co/spaces/Saudiwe/saudi-arabia-ai-statistics-2026
 - Mendeley Data: https://data.mendeley.com/datasets/bgwcgrrv55/1
 - Issuu (report): https://issuu.com/saudiwe/docs/saudi_arabia_ai_statistics_2026_registrations_t
 - Internet Archive (report): https://archive.org/details/saudi-ai-statistics-2026-report
