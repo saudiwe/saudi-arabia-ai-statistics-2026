@@ -89,5 +89,9 @@ info@saudiwe.com
 
 - Wakelet: https://wakelet.com/wake/OcLA174qRaTqGUAzZ_I8X
 - Posit Connect Cloud: https://connect.posit.cloud/saudiwe/content/01a288e2-8442-71c8-0fd1-485c8efcfdea
+- Padlet: https://padlet.com/info_xc58/saudi-arabia-ai-statistics-2026-s026iptsgu3uyzl5sz9a
+- npm: https://www.npmjs.com/package/saudi-arabia-ai-statistics
+- Calaméo: https://www.calameo.com/read/00836457003690f155582
+
 
 
