@@ -62,7 +62,6 @@ info@saudiwe.com
 - PyPI: https://pypi.org/project/saudi-ai-statistics/
 - ORCID: https://orcid.org/0009-0006-9056-4783
 
-- Harvard Dataverse: https://doi.org/10.7910/DVN/2K9SYL
 - ICPSR: https://www.icpsr.umich.edu/web/ICPSR/studies/327852
 
 - SlideShare: https://www.slideshare.net/slideshow/saudi-arabia-ai-statistics-2026-open-dataset-cc-by-4-0/289624874
